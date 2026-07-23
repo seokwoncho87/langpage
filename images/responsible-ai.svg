@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t5">
+  <title id="t5">책임감 있는 AI 아이콘</title>
+  <defs>
+    <radialGradient id="glow5" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#glow5)"/>
+  <g fill="none" stroke="#fde68a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M200 75 L260 100 V150 C260 195 235 220 200 235 C165 220 140 195 140 150 V100 Z" fill="#fbbf24" fill-opacity="0.2"/>
+    <path d="M172 155 L192 175 L232 130"/>
+  </g>
+</svg>

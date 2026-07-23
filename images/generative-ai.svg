@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t1">
+  <title id="t1">생성형 AI 아이콘</title>
+  <defs>
+    <radialGradient id="glow1" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stroke1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#glow1)"/>
+  <g fill="none" stroke="url(#stroke1)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M200 90 L214 140 L264 154 L214 168 L200 218 L186 168 L136 154 L186 140 Z" fill="#8b5cf6" fill-opacity="0.25"/>
+    <path d="M120 100 L127 118 L145 125 L127 132 L120 150 L113 132 L95 125 L113 118 Z" fill="#c4b5fd" fill-opacity="0.4"/>
+    <path d="M285 165 L290 178 L303 183 L290 188 L285 201 L280 188 L267 183 L280 178 Z" fill="#c4b5fd" fill-opacity="0.4"/>
+  </g>
+  <circle cx="200" cy="154" r="90" fill="none" stroke="#8b5cf6" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="2 6"/>
+</svg>

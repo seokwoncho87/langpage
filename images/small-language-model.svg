@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t6">
+  <title id="t6">소형언어모델 아이콘</title>
+  <defs>
+    <radialGradient id="glow6" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#glow6)"/>
+  <g fill="#60a5fa" fill-opacity="0.28" stroke="#93c5fd" stroke-width="3" stroke-linejoin="round">
+    <rect x="160" y="160" width="80" height="45" rx="6"/>
+    <rect x="172" y="120" width="56" height="40" rx="6"/>
+    <rect x="182" y="85" width="36" height="35" rx="6"/>
+  </g>
+</svg>
